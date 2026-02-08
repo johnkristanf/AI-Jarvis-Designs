@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 
 
 IMAGE_FOLDER = "generated_images"
-
+ 
 app = Flask(__name__)
 CORS(
     app,
